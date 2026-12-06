@@ -145,7 +145,7 @@
     "sass-embedded": "^1.89.2",
     "sirv": "^3.0.1",
     "strip-literal": "^3.0.0",
-    "terser": "^5.42.0",
+    "terser": "^5.51.3",
     "tsconfck": "^3.1.6",
     "types": "link:./types",
     "ufo": "^1.6.1",
